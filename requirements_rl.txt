@@ -1,0 +1,33 @@
+# Deep Reinforcement Learning Dependencies
+# Install: pip install -r requirements_rl.txt
+
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# RL Environments
+gymnasium>=0.29.0
+gym>=0.26.0  # For backward compatibility
+
+# Numerical Computing
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Visualization and Logging
+tensorboard>=2.13.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Configuration Management
+pyyaml>=6.0
+omegaconf>=2.3.0
+
+# Progress Tracking
+tqdm>=4.65.0
+
+# Data Management
+pandas>=2.0.0
+
+# Utilities
+cloudpickle>=2.2.0
+psutil>=5.9.0
